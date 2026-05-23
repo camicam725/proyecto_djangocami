@@ -1,0 +1,15 @@
+<h1>
+    {{ persona.nombre }} {{ persona.apellido }}
+</h1>
+
+<h2>Mascotas</h2>
+
+<ul>
+    {% for mascota in persona.mascotas.all %}
+        <li>
+            {{ mascota.nombre }} - {{ mascota.tipo }}
+        </li>
+    {% empty %}
+        <li>No tiene mascotas</li>
+    {% endfor %}
+</ul>

@@ -1,0 +1,11 @@
+<h1>Pipol</h1>
+
+<ul>
+    {% for persona in personas %}
+        <li>
+            <a href="/persona/{{ persona.id }}/">
+                {{ persona.nombre }} {{ persona.apellido }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>
